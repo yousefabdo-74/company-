@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل الموظفين</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">شركتي.كوم</a>
+            <div class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="directory.html" class="active">دليل الموظفين</a>
+                <a href="chat.html">المحادثات</a>
+            </div>
+            <div class="user-profile">
+                <span>أحمد محمد</span>
+                <img src="https://via.placeholder.com/40" alt="User" class="user-avatar">
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>دليل الموظفين</h1>
+        <p style="color: var(--text-light); margin-bottom: 20px;">ابحث عن زميلك وابدأ التعاون</p>
+
+        <input type="text" class="search-bar" placeholder="ابحث بالاسم، القسم، أو الدور..." onkeyup="filterEmployees()">
+
+        <div class="employee-grid" id="employeeList">
+            
+            <!-- موظف 1 -->
+            <div class="employee-card">
+                <img src="https://via.placeholder.com/80" alt="Employee" class="employee-img">
+                <h3>سارة علي</h3>
+                <p class="employee-role">مديرة الموارد البشرية</p>
+                <button class="btn-contact">مراسلة</button>
+            </div>
+
+            <!-- موظف 2 -->
+            <div class="employee-card">
+                <img src="https://via.placeholder.com/80" alt="Employee" class="employee-img">
+                <h3>خالد عمر</h3>
+                <p class="employee-role">مطور برمجيات (Frontend)</p>
+                <button class="btn-contact">مراسلة</button>
+            </div>
+
+            <!-- موظف 3 -->
+            <div class="employee-card">
+                <img src="https://via.placeholder.com/80" alt="Employee" class="employee-img">
+                <h3>منى يوسف</h3>
+                <p class="employee-role">مصممة جرافيك</p>
+                <button class="btn-contact">مراسلة</button>
+            </div>
+
+            <!-- موظف 4 -->
+            <div class="employee-card">
+                <img src="https://via.placeholder.com/80" alt="Employee" class="employee-img">
+                <h3>يوسف حسن</h3>
+                <p class="employee-role">مدير مبيعات</p>
+                <button class="btn-contact">مراسلة</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // كود بسيط للبحث (JavaScript)
+        function filterEmployees() {
+            let input = document.querySelector('.search-bar').value.toLowerCase();
+            let cards = document.getElementsByClassName('employee-card');
+
+            for (let i = 0; i < cards.length; i++) {
+                let name = cards[i].querySelector('h3').innerText.toLowerCase();
+                let role = cards[i].querySelector('.employee-role').innerText.toLowerCase();
+                
+                if (name.includes(input) || role.includes(input)) {
+                    cards[i].style.display = "";
+                } else {
+                    cards[i].style.display = "none";
+                }
+            }
+        }
+    </script>
+</body>
+</html>

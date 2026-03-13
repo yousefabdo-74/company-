@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة الموظفين | الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- القائمة العلوية -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">شركتي.كوم</a>
+            <div class="nav-links">
+                <a href="index.html" class="active">الرئيسية</a>
+                <a href="directory.html">دليل الموظفين</a>
+                <a href="chat.html">المحادثات</a>
+            </div>
+            <div class="user-profile">
+                <span>أحمد محمد</span>
+                <img src="https://via.placeholder.com/40" alt="User" class="user-avatar">
+            </div>
+        </nav>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="container">
+        <h1>أهلاً بك، أحمد 👋</h1>
+        <p style="color: var(--text-light); margin-bottom: 20px;">إليك ملخص نشاطك اليوم</p>
+
+        <div class="dashboard-grid">
+            <!-- بطاقة 1: إحصائيات -->
+            <div class="card">
+                <h3>📊 إحصائيات سريعة</h3>
+                <p>المهام المكتملة: <strong>12</strong></p>
+                <p>الرسائل الجديدة: <strong>5</strong></p>
+                <p>اجتماعات اليوم: <strong>2</strong></p>
+            </div>
+
+            <!-- بطاقة 2: تواصل سريع -->
+            <div class="card">
+                <h3>🚀 تواصل سريع</h3>
+                <p>هل تحتاج مساعدة من قسم الموارد البشرية؟</p>
+                <button class="btn-contact" style="margin-top: 10px;">تواصل مع HR</button>
+            </div>
+
+            <!-- بطاقة 3: إشعارات -->
+            <div class="card">
+                <h3>🔔 آخر الإشعارات</h3>
+                <ul style="list-style: none; padding-right: 0;">
+                    <li style="padding: 10px 0; border-bottom: 1px solid #eee;">📢 اجتماع الفريق الساعة 4 عصراً</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #eee;">🎉 عيد ميلاد سارة غداً!</li>
+                    <li style="padding: 10px 0;">📄 تم تحديث سياسة الشركة</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
